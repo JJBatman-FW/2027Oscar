@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今晚看哪部？金球獎選片測驗</title>
+<meta name="claude:search" content="回答6個問題，從38部金球獎入圍電影中挑出適合你的一部與兩部備選。可依觀看地點、類型、片長、同行者與評分偏好篩選，版面像一張電影票。">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#e9eef6;--card:#fff;--ink:#16233f;--mute:#56627a;--gold:#8a6200;--line:#c3ccdc;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111a30;--card:#1b2745;--ink:#eef1f8;--mute:#a9b4cc;--gold:#e8bd55;--line:#3a4869;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#111a30;--card:#1b2745;--ink:#eef1f8;--mute:#a9b4cc;--gold:#e8bd55;--line:#3a4869;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC",system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:2rem 1rem}h1{font-size:1.7rem;margin:0 0 1rem}h2{font-size:1.25rem;margin:0 0 1rem}
+.t{background:var(--card);border-radius:14px;padding:1.5rem}.stub{border-top:2px dashed var(--line);margin-top:1.25rem;padding-top:1rem}
+button{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:1.5px solid var(--line);border-radius:8px;padding:.6rem 1rem;margin:.5rem 0;cursor:pointer}
+button:hover,button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold)}
+small,.m{color:var(--mute)}.big{font-size:1.8rem;font-weight:700;color:var(--gold);line-height:1.35}progress{width:100%;height:6px;accent-color:var(--gold)}
+</style></head><body><main><h1>今晚看哪部？</h1><div class="t" id="app" aria-live="polite"></div>
+<p><small>上架與場次請以平台和戲院公告為準。</small></p></main>
+<script>
+// 片名|片長|類型|簡介|番茄|爆米花|管道|分級
+const F=`奧德賽|172|冒險、動作、奇幻|特洛伊戰後，奧德修斯的返鄉路|94|96|Apple TV租借／購買|R
+黑球|160|劇情、浪漫、LGBTQ|跨三個年代的同志生命故事|86|97|院線（11/20上映）|R
+假如愛有如果|164|劇情|失業工人受邀入鏡紀錄片|96|81|Netflix|R
+完美家庭風暴|146|劇情|移居挪威的家庭被控虐童|91|88|院線2027/1/15|R
+一瞬間|197|劇情|安養院院長與重病劇作家改革照護|93|||PG-13
+跑趴男孩|126|喜劇、劇情、LGBTQ|派對公關發現自己有個10歲兒子|98|97||R
+開放性邀請|106|喜劇、劇情、浪漫|夫妻與鄰居的晚餐揭開婚姻裂痕|95|89|院線8/28上映，串流未查到|R
+野馬九號|116|喜劇、劇情、犯罪、懸疑驚悚|兩名中情局探員在1973年的任務|93|92|院線2027/1/8|R
+極限返航|156|科幻、冒險|教師在太空船醒來，肩負拯救地球任務|95|95|Prime Video|PG-13
+出道即天后|105|喜劇、劇情|家庭主婦投入社區劇場|91|75||R
+我就是洛基|128|劇情、傳記|史特龍拍出《洛基》的過程|87|98||PG-13
+愛你致死不渝|108|恐怖、懸疑驚悚|許願讓心儀對象愛上自己，後果失控|93|94|CATCHPLAY+、Apple TV|R
+玩具總動員5|102|家庭、喜劇、冒險、動畫|玩具對上高科技平板|92|94|Disney+、Apple TV|PG
+威利狼全面開告|101|家庭、喜劇、冒險、動畫|威利狼控告Acme公司|96|94||PG
+野林守護戰|132|奇幻、冒險、動畫、動作|少女闖入魔法森林救弟弟|97|96||PG-13
+雷岡恩：黑暗星城|119|動作、冒險、動畫、科幻、懸疑驚悚|私家偵探捲入危險案件|90|96|Netflix（12/18上架）|PG
+小鐵的夏日樂章|90|家庭、劇情、動畫|10歲男孩必須穿上鐵製束衣|100|||PG
+糾纏|102|喜劇、劇情、動畫|女子返家照顧失智母親|95|||R
+牛頭怪的迷宮|140|劇情|俄國主管面臨徵兵壓力與妻子外遇|95|80||
+1949|82|劇情|湯瑪斯曼父女穿越戰後德國|93|80||
+蜘蛛人：重生日|145|動作、冒險、奇幻|彼得帕克為保護親友重披戰衣|90|97|加長版院線2027/1/6|PG-13
+麥可傑克森|127|傳記、劇情、音樂|流行天王的生平|37|97|HBO Max|PG-13
+哥吉拉-0.0|135|科幻、動作、冒險|日本遭基多拉威脅|91|95||R
+後室|110|科幻、奇幻、懸疑驚悚、恐怖|人掉進無盡的走廊迷宮|85|74||R
+袒裎相見|174|紀錄片|伊莉莎白霍姆斯入獄前的生活|97|95||R
+挖掘者|129|喜劇、劇情|石油大亨可能闖下毀滅世界的禍|52|77|院線10/1上映，串流未查到|R
+人工智慧|140|傳記、喜劇、懸疑驚悚、劇情|OpenAI開除又請回執行長的風波|93|||PG-13
+抓馬戀人|146|劇情、浪漫、喜劇、懸疑驚悚|婚前坦白的秘密動搖感情|76|78|院線4/2上映，串流未查到|R
+揭密日|145|科幻、懸疑驚悚、劇情|氣象主播突然獲得異能|79|65|院線6/10上映，串流未查到|PG-13
+親密怪物|114|劇情|母親發現丈夫可能涉及重罪|70|64||R
+雙面蘿絲|93|歷史、劇情、LGBTQ|17世紀女子扮男裝爭取莊園|93|||
+艾爾西諾|111|劇情|罹患愛滋的演員力拚演出哈姆雷特|85|94||R
+巨獸！|124|劇情、音樂|大提琴家返鄉做電影配樂|78|84||R
+實境誘捕|109|犯罪、劇情、懸疑驚悚|實境節目主持人漢森的起落|87|78||R
+紐約最後一個扒手|88|犯罪、劇情、懸疑驚悚|扒手偷到不該偷的人|97|90||R
+屍控片場性愛死|112|恐怖、喜劇、LGBTQ|導演重啟經典砍殺片|93|79||R
+就是柳柳的他|105|奇幻、浪漫、喜劇|漁婦訂做的柳條丈夫活了過來|95|91||R
+關懷備至|107|喜劇、劇情|兒保社工同時擔心年邁父母|100|||R`.split("\n").map(l=>l.split("|"));
+const Q=[
+["難得有空，電影想怎麼看？",[["回家窩沙發，打開串流平台","h"],["買桶爆米花，進電影院","c"],["都可以，沒有特別想法",""]]],
+["燈一暗，你最希望銀幕上出現什麼？",[["一場追逐或大冒險","動作|冒險"],["不存在於現實的世界","科幻|奇幻"],["讓我笑出聲的人","喜劇"],["一個猜不透、有點發毛的謎","懸疑|犯罪|恐怖"],["一段好好說的人生故事","劇情"]]],
+["如果能幫這部片加一味，你選？",[["來點心動","浪漫"],["真的發生過的事","傳記|歷史|紀錄"],["會動的畫，童心不滅","動畫"],["耳朵也要享受","音樂"],["原味就好","x"]]],
+["今天身邊的座位是誰？",[["自己，享受一個人的時光","s"],["曖昧對象或另一半","p"],["一群愛吐槽的朋友","g"],["家人，全家一起看","f"],["有12歲以下的小朋友","k"]]],
+["你的屁股能坐多久？",[["兩小時內，明天還要早起","120"],["兩個半小時，中場不滑手機","150"],["好片多長都奉陪","999"]]],
+["猶豫不決時，你會聽誰的？",[["專業影評怎麼說","4"],["看過的路人都說讚","5"]]]];
+let a=[];const app=document.getElementById("app");
+function el(t,x,c){const e=document.createElement(t);e.textContent=x;if(c)e.className=c;app.append(e);return e}
+function btn(x,f){el("button",x).onclick=f}
+function show(){app.innerHTML="";const i=a.length;if(i==Q.length)return result();
+const p=el("progress","");p.max=Q.length;p.value=i;el("small",`第 ${i+1} 題，共 ${Q.length} 題`);el("h2",Q[i][0]);
+Q[i][1].forEach(o=>btn(o[0],()=>{a.push(o[1]);show()}));if(i)btn("回上一題",()=>{a.pop();show()})}
+const home=c=>/Netflix|Apple|Disney|Prime|HBO|CATCH/.test(c),has=(f,k)=>new RegExp(k).test(f[2]);
+function result(){const[w,g1,g2,age,max,tr]=a;
+const r=F.filter(f=>(w!="h"||home(f[6]))&&(w!="c"||/1\/|11\/20/.test(f[6])&&f[6].startsWith("院線")||f[6].startsWith("加長版"))&&(age!="k"||f[7]=="PG")&&+f[1]<=+max)
+.map(f=>[(has(f,g1)?10:0)+(has(f,g2)?4:0)+(age=="f"?(has(f,"家庭")?3:0)+(/^PG/.test(f[7])?2:0):age=="p"?(has(f,"浪漫")?3:0):age=="g"?(has(f,"喜劇|恐怖|動作")?2:0):0)+(+f[+tr]||75)/25,f]).sort((x,y)=>y[0]-x[0]);
+if(!r.length){el("h2","沒有同時符合的片");el("p","試著放寬片長或觀看地點。")}else{
+const f=r[0][1];el("small","你的電影票");el("div",f[0],"big");el("p",f[3]);
+el("div",`${f[2]}｜${f[1]}分鐘`,"m");
+el("div","觀看管道："+(f[6]||"未查到"),"stub");
+if(!has(f,g1))el("p","沒有完全符合類型的片，這是最接近的選擇。","m");
+if(r.length>1)el("p","備選："+r.slice(1,3).map(x=>`${x[1][0]}（${x[1][6]||"管道未查到"}）`).join("；"),"stub")}
+btn("重新測驗",()=>{a=[];show()})}
+show();
+</script></body></html>
