@@ -1,0 +1,81 @@
+{
+  "last_updated": "2026-12-17 20:13",
+  "config": {
+    "page_title": "2027 第 99 屆奧斯卡金像獎完整報導",
+    "hero_title": "榮耀之夜：完整得獎與入圍即時追蹤",
+    "hero_subtitle": "第 99 屆奧斯卡金像獎",
+    "show_winners": false,
+    "winners_title": "2027 奧斯卡完整得獎名單即時更新",
+    "winners_desc": "2027奧斯卡頒獎典禮美國時間3月11日晚間登場，面對多部國際強片環伺，名導克里斯多夫．諾蘭能否憑著「奧德賽」再抱回小金人，還是「黑球」會抱回最大獎，會西班牙寫下新歷史。",
+    "winners_btn_text": "最新結果即時看",
+    "winners_link": "https://www.cna.com.tw/news/amov/202603160062.aspx",
+    "nominees_title": "奧斯卡入圍名單　好片哪裡看",
+    "nominees_desc": "2027奧斯卡入圍名單公布，今年多部來自世界各國電影同台競爭，追求電影界最高榮譽獎項。想了解但不知道要從哪部電影看起？來回答幾個簡單問題，讓中央社幫你挑好片。",
+    "nominees_btn_text": "金獎強片從誰開始看？",
+    "nominees_link": "https://www.cna.com.tw/news/amov/202601220409.aspx"
+  },
+  "frontrunners": [
+    {
+      "category": "最佳影片",
+      "name": "",
+      "work": "奧德賽",
+      "win_count": 3,
+      "won_awards": "金球獎、評論家選擇獎、製片工會獎"
+    },
+    {
+      "category": "最佳影片",
+      "name": "",
+      "work": "黑球",
+      "win_count": 4,
+      "won_awards": "紐約影評人協會獎、演員工會獎最佳整體演出、歌壇獎、國家影評人獎"
+    },
+    {
+      "category": "最佳導演",
+      "name": "克里斯多夫．諾蘭",
+      "work": "奧德賽",
+      "win_count": 2,
+      "won_awards": "金球獎、導演工會獎"
+    },
+    {
+      "category": "最佳演員",
+      "name": "茱莉安摩爾",
+      "work": "出道即天后",
+      "win_count": 2,
+      "won_awards": "演員工會獎、英國奧斯卡"
+    },
+    {
+      "category": "最佳紀錄片",
+      "name": "—",
+      "work": "坦誠相見",
+      "win_count": 1,
+      "won_awards": "日舞影展評審團大獎"
+    },
+    {
+      "category": "最佳動畫",
+      "name": "—",
+      "work": "野林保衛戰",
+      "win_count": 2,
+      "won_awards": "安妮獎、金球獎"
+    }
+  ],
+  "special_topics": [
+    {
+      "title": "2027 奧斯卡幕後技術大解析",
+      "summary": "",
+      "image_url": "",
+      "link_url": ""
+    }
+  ],
+  "more_links": [
+    {
+      "source_name": "中央社",
+      "title": "奧斯卡相關",
+      "url": "https://www.cna.com.tw/topic/newstopic/4061.aspx"
+    },
+    {
+      "source_name": "中央社",
+      "title": "特派紅毯直擊",
+      "url": "https://www.cna.com.tw/news/amov/202603160021.aspx"
+    }
+  ]
+}
