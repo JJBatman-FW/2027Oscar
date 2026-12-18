@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>2027 第 99 屆奧斯卡金像獎完整報導 | 2027 奧斯卡特別企劃</title>
+  <meta name="description" content="2027 第 99 屆奧斯卡金像獎完整得獎名單、入圍焦點、獎季風向球領跑者與深度專題。">
+
+  <style>
+     
+    :root {
+      --bg-dark: #0D0D0F;
+      --bg-card: #1A1A1F;
+      --gold: #D4AF37;
+      --gold-light: #F3E5AB;
+      --text-main: #F5F5F7;
+      --text-muted: #A1A1A6;
+      --border-color: #2C2C35;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 40px;
+    }
+
+    .app-container {
+      max-width: 480px;
+      margin: 0 auto;
+      background-color: var(--bg-dark);
+      min-height: 100vh;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+    }
+
+     
+    .hero {
+      padding: 40px 20px 28px;
+      text-align: center;
+      background: linear-gradient(180deg, #241E0E 0%, var(--bg-dark) 100%);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+     
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(13, 13, 15, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      overflow-x: auto;
+      gap: 10px;
+      padding: 12px 16px;
+      scrollbar-width: none;
+    }
+
+    .sticky-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .sticky-nav a {
+      flex: 0 0 auto;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 16px;
+      background-color: var(--bg-card);
+      transition: all 0.2s;
+    }
+
+    .sticky-nav a:active,
+    .sticky-nav a:hover {
+      color: var(--bg-dark);
+      background-color: var(--gold);
+    }
+
+     
+    section {
+      padding: 28px 16px 8px;
+      scroll-margin-top: 56px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      padding-left: 10px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .section-header h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .section-header span {
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+    }
+
+     
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px 16px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
+     
+    .btn-gold {
+      display: inline-block;
+      width: 100%;
+      padding: 12px 16px;
+      background: linear-gradient(90deg, #B8860B, var(--gold));
+      color: #0D0D0F;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      width: 100%;
+      padding: 11px 16px;
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+     
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+      scrollbar-width: none;
+    }
+
+    .filter-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      flex: 0 0 auto;
+      background-color: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active {
+      background-color: var(--gold);
+      color: #0D0D0F;
+      border-color: var(--gold);
+    }
+
+     
+    .carousel-track {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+      scrollbar-width: none;
+    }
+
+    .carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .carousel-track.hidden {
+      display: none !important;
+    }
+
+     
+    .carousel-card {
+      flex: 0 0 210px;
+       
+      scroll-snap-align: start;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .carousel-img-wrap {
+      position: relative;
+      width: 100%;
+      height: 140px;
+      background-color: #25252D;
+    }
+
+    .carousel-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .carousel-img-empty {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+     
+    .carousel-badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: rgba(13, 13, 15, 0.85);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 4px 8px;
+      text-align: center;
+      line-height: 1.1;
+    }
+
+    .carousel-badge .num {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .carousel-badge .label {
+      font-size: 10px;
+      color: var(--gold);
+      display: block;
+    }
+
+    .carousel-body {
+      padding: 12px;
+      flex: 1;
+    }
+
+    .carousel-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #FFF;
+      margin-bottom: 4px;
+    }
+
+    .carousel-awards {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+     
+    .ext-link-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      gap: 12px;
+    }
+
+    .ext-source {
+      font-size: 12px;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .ext-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #FFF;
+      margin-top: 2px;
+    }
+
+    .ext-arrow {
+      font-size: 18px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+     
+    .hidden {
+      display: none !important;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 16px 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-color);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    
+    <header class="hero">
+      <div class="hero-badge">Oscars 2027</div>
+      <h1>榮耀之夜：完整得獎與入圍即時追蹤</h1>
+      <p>第 99 屆奧斯卡金像獎</p>
+    </header>
+
+    
+    <nav class="sticky-nav">
+      
+      <a href="#winners" id="nav-winners" class="hidden">頒獎結果</a>
+      <a href="#nominees">入圍名單</a>
+      <a href="#frontrunners">風向球</a>
+      <a href="#special">特別主題</a>
+      <a href="#more">更多報導</a>
+    </nav>
+
+    <main>
+      
+      <section id="winners" class="hidden">
+        <div class="section-header">
+          <h2>頒獎結果</h2>
+          <span>WINNERS</span>
+        </div>
+        <div class="card">
+          <div class="card-title">2027 奧斯卡完整得獎名單即時更新</div>
+          <p class="card-desc">2027奧斯卡頒獎典禮美國時間3月11日晚間登場，面對多部國際強片環伺，名導克里斯多夫．諾蘭能否憑著「奧德賽」再抱回小金人，還是「黑球」會抱回最大獎，會西班牙寫下新歷史。</p>
+          <a href="https://www.cna.com.tw/news/amov/202603160062.aspx" class="btn-gold" target="_blank" rel="noopener">最新結果即時看</a>
+        </div>
+      </section>
+
+      
+      <section id="nominees">
+        <div class="section-header">
+          <h2>入圍名單</h2>
+          <span>NOMINEES</span>
+        </div>
+        <div class="card">
+          <div class="card-title">奧斯卡入圍名單　好片哪裡看</div>
+          <p class="card-desc">2027奧斯卡入圍名單公布，今年多部來自世界各國電影同台競爭，追求電影界最高榮譽獎項。想了解但不知道要從哪部電影看起？來回答幾個簡單問題，讓中央社幫你挑好片。</p>
+          <a href="https://www.cna.com.tw/news/amov/202601220409.aspx" class="btn-outline" target="_blank" rel="noopener">金獎強片從誰開始看？</a>
+        </div>
+      </section>
+
+      
+      <section id="frontrunners">
+        <div class="section-header">
+          <h2>風向球・獎季領跑者</h2>
+          <span>FRONTRUNNERS</span>
+        </div>
+        <div class="filter-tabs">
+<button class="filter-btn active" onclick="filterFrontrunners('最佳影片', this)">🏆 最佳影片</button>
+<button class="filter-btn " onclick="filterFrontrunners('最佳導演', this)">🎬 最佳導演</button>
+<button class="filter-btn " onclick="filterFrontrunners('最佳男主角', this)">⭐ 最佳男主角</button>
+<button class="filter-btn " onclick="filterFrontrunners('最佳女主角', this)">⭐ 最佳女主角</button>
+<button class="filter-btn " onclick="filterFrontrunners('最佳紀錄片', this)">🎥 最佳紀錄片</button>
+<button class="filter-btn " onclick="filterFrontrunners('最佳動畫', this)">✨ 最佳動畫</button>
+</div>
+<div class="carousel-track " data-category="最佳影片">
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">3</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">奧德賽</div>
+            <div class="carousel-awards">金球獎、評論家選擇獎、製片工會獎</div>
+          </div>
+        </div>
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">4</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">黑球</div>
+            <div class="carousel-awards">紐約影評人協會獎、演員工會獎最佳整體演出、歌壇獎、國家影評人獎</div>
+          </div>
+        </div>
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">1</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">開放性邀請</div>
+            <div class="carousel-awards">英國奧斯卡</div>
+          </div>
+        </div>
+</div>
+<div class="carousel-track hidden" data-category="最佳導演">
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">2</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">克里斯多夫．諾蘭</div>
+            <div class="carousel-awards">奧德賽・金球獎、導演工會獎</div>
+          </div>
+        </div>
+</div>
+<div class="carousel-track hidden" data-category="最佳男主角">
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">4</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">安德魯．史考特</div>
+            <div class="carousel-awards">艾爾西諾・演員工會獎、英國奧斯卡</div>
+          </div>
+        </div>
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">8</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">約翰．馬可維奇</div>
+            <div class="carousel-awards">野馬九號・威尼斯影帝、評論家選擇獎</div>
+          </div>
+        </div>
+</div>
+<div class="carousel-track hidden" data-category="最佳女主角">
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">2</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">茱莉安摩爾</div>
+            <div class="carousel-awards">出道即天后・演員工會獎、英國奧斯卡</div>
+          </div>
+        </div>
+</div>
+<div class="carousel-track hidden" data-category="最佳紀錄片">
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">1</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">坦誠相見</div>
+            <div class="carousel-awards">日舞影展評審團大獎</div>
+          </div>
+        </div>
+</div>
+<div class="carousel-track hidden" data-category="最佳動畫">
+
+        <div class="carousel-card">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-empty">無照片</div>
+            <div class="carousel-badge">
+              <span class="num">2</span>
+              <span class="label">座獎</span>
+            </div>
+          </div>
+          <div class="carousel-body">
+            <div class="carousel-title">野林保衛戰</div>
+            <div class="carousel-awards">安妮獎、金球獎</div>
+          </div>
+        </div>
+</div>
+
+      </section>
+
+      
+      <section id="special">
+        <div class="section-header">
+          <h2>特別的主題</h2>
+          <span>SPECIAL FEATURES</span>
+        </div>
+        <div id="special-container">
+          
+    <div class="card">
+      <div class="card-title">2027 奧斯卡幕後技術大解析</div>
+      <p class="card-desc"></p>
+      <a href="#" class="btn-outline" target="_blank" rel="noopener">閱讀完整專題 →</a>
+    </div>
+        </div>
+      </section>
+
+      
+      <section id="more">
+        <div class="section-header">
+          <h2>看更多報導</h2>
+          <span>MORE COVERAGE</span>
+        </div>
+        <div id="more-container">
+          
+    <a href="https://www.cna.com.tw/topic/newstopic/4061.aspx" target="_blank" rel="noopener" class="card ext-link-card">
+      <div>
+        <div class="ext-source">中央社</div>
+        <div class="ext-title">奧斯卡相關</div>
+      </div>
+      <span class="ext-arrow">↗</span>
+    </a>
+
+    <a href="https://www.cna.com.tw/news/amov/202603160021.aspx" target="_blank" rel="noopener" class="card ext-link-card">
+      <div>
+        <div class="ext-source">中央社</div>
+        <div class="ext-title">特派紅毯直擊</div>
+      </div>
+      <span class="ext-arrow">↗</span>
+    </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>資料最後更新時間：2026-12-18 15:58</p>
+      <p>© 2027 奧斯卡特別企劃</p>
+    </footer>
+
+  </div>
+  <script>
+    function filterFrontrunners(category, btnEl) {
+      
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      btnEl.classList.add('active');
+
+      
+      document.querySelectorAll('.carousel-track').forEach(track => {
+        if (track.getAttribute('data-category') === category) {
+          track.classList.remove('hidden');
+          track.scrollLeft = 0; 
+        } else {
+          track.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+
+</html>
