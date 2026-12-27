@@ -376,63 +376,71 @@
     @media (min-width: 768px) {
 
        
-      body {
-        max-width: 1120px;
-        margin: 0 auto;
-        padding: 32px 24px 64px;
+      .app-container {
+        max-width: 1080px;
+        padding: 0 24px 60px;
+        box-shadow: none;
       }
 
        
-      header h1,
-      .hero-title {
-        font-size: 2.5rem;
-        line-height: 1.25;
+      .hero {
+        padding: 56px 24px 36px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .sticky-nav {
+        justify-content: center;
+        gap: 16px;
       }
 
        
-      .card-grid,
-      .news-grid,
-      .section-grid {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
+      #winners .btn-gold,
+      #nominees .btn-outline {
+        width: auto;
+        min-width: 220px;
       }
 
        
-      .carousel-track,
-      .frontrunners-track {
+      .carousel-track {
         gap: 18px;
         padding-bottom: 14px;
       }
 
-      .frontrunner-card {
+      .carousel-card {
         flex: 0 0 245px;
-         
+      }
+
+      .carousel-img-wrap {
+        height: 160px;
       }
 
        
-      .carousel-track::-webkit-scrollbar,
-      .frontrunners-track::-webkit-scrollbar {
-        height: 7px;
+      #special-container,
+      #more-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
       }
 
-      .carousel-track::-webkit-scrollbar-thumb,
-      .frontrunners-track::-webkit-scrollbar-thumb {
-        background: rgba(212, 175, 55, 0.45);
-        border-radius: 4px;
-      }
-
-      .carousel-track::-webkit-scrollbar-thumb:hover,
-      .frontrunners-track::-webkit-scrollbar-thumb:hover {
-        background: rgba(212, 175, 55, 0.8);
+      #special-container .card,
+      #more-container .card {
+        margin-bottom: 0;
       }
     }
 
      
     @media (min-width: 1200px) {
-      body {
-        max-width: 1240px;
+      .app-container {
+        max-width: 1200px;
       }
+    }
     }
   </style>
 </head>
@@ -926,7 +934,7 @@
     </main>
 
     <footer>
-      <p>資料最後更新時間：2026-12-27 19:39</p>
+      <p>資料最後更新時間：2026-12-27 19:56</p>
       <p>© 2027 奧斯卡特別企劃</p>
     </footer>
 
