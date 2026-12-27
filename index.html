@@ -371,6 +371,69 @@
       border-top: 1px solid var(--border-color);
       margin-top: 24px;
     }
+
+     
+    @media (min-width: 768px) {
+
+       
+      body {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 32px 24px 64px;
+      }
+
+       
+      header h1,
+      .hero-title {
+        font-size: 2.5rem;
+        line-height: 1.25;
+      }
+
+       
+      .card-grid,
+      .news-grid,
+      .section-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+       
+      .carousel-track,
+      .frontrunners-track {
+        gap: 18px;
+        padding-bottom: 14px;
+      }
+
+      .frontrunner-card {
+        flex: 0 0 245px;
+         
+      }
+
+       
+      .carousel-track::-webkit-scrollbar,
+      .frontrunners-track::-webkit-scrollbar {
+        height: 7px;
+      }
+
+      .carousel-track::-webkit-scrollbar-thumb,
+      .frontrunners-track::-webkit-scrollbar-thumb {
+        background: rgba(212, 175, 55, 0.45);
+        border-radius: 4px;
+      }
+
+      .carousel-track::-webkit-scrollbar-thumb:hover,
+      .frontrunners-track::-webkit-scrollbar-thumb:hover {
+        background: rgba(212, 175, 55, 0.8);
+      }
+    }
+
+     
+    @media (min-width: 1200px) {
+      body {
+        max-width: 1240px;
+      }
+    }
   </style>
 </head>
 
@@ -863,7 +926,7 @@
     </main>
 
     <footer>
-      <p>資料最後更新時間：2026-12-27 19:28</p>
+      <p>資料最後更新時間：2026-12-27 19:39</p>
       <p>© 2027 奧斯卡特別企劃</p>
     </footer>
 
